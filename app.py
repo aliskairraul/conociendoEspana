@@ -144,5 +144,5 @@ def render_content(tab):
 
 # 🏁 Ejecutar la app
 if __name__ == "__main__":
-    app.run_server(debug=False)
+    app.run_server(debug=False, host="0.0.0.0", port=7860)
     # app.run(debug=True)
