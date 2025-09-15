@@ -1,0 +1,129 @@
+/* 🎯 Tabs */
+.nav-tabs {
+    border-bottom: none !important;
+}
+
+.nav-tabs .nav-link {
+    border: none !important;
+    margin-right: 0.5rem;
+    padding: 0.5rem 1rem;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #5a7a91; 
+    color: #fad775;
+    font-weight: bold;
+}
+
+.dash-table-container {
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+}
+.dash-table-container .dash-spreadsheet-container {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.dash-table-container {
+    border: 2px dashed red;
+}
+
+.btn-back{
+    background-color: #5a7a91;
+}
+
+/* 🧱 Header y Footer */
+.header-container,
+.footer-container {
+    background-color: #5a7a91;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+}
+
+.footer-text {
+    color: white;
+    text-align: center;
+    display: block;
+    margin-top: 1rem;
+}
+
+/* 🖼️ Imagen y columnas */
+.img-home {
+    width: 100%;
+    height: 67vh;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    object-fit: cover;
+}
+
+.image-col,
+.img-home,
+.work_container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* 🧩 Título */
+.header-title {
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-size: 1.6rem;
+}
+
+/* 🧭 Contenedor principal */
+#main-content {
+    height: calc(100vh - 8rem); /* Ajusta según altura de header + footer */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 4rem; /* Previene solapamiento con footer fijo */
+}
+
+/* 📦 Contenido de pestañas */
+.contenido-pestana {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    height: 80vh;
+}
+
+.contenido-sub-pestana{
+    height: 100%;
+}
+
+.tab-3-right,
+.tab-4-right {
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+    height: 100%;
+}
+
+/* 🧠 Responsive */
+@media (max-width: 768px) {
+    .image-col {
+        display: none !important;
+    }
+
+    .header-container,
+    .footer-container {
+        padding: 0.5rem 0.75rem;
+    }
+
+    .header-title {
+        font-size: 1.4rem;
+        margin-bottom: 0.25rem;
+    }
+
+    .contenido-pestana {
+        padding: 1.5rem 1rem;
+    }
+}
