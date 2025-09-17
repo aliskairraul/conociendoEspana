@@ -35,10 +35,6 @@
     overflow-y: auto;
 }
 
-/*.dash-table-container {
-    border: 2px dashed red;
-}*/
-
 .btn-back{
     background-color: #5a7a91;
 }
@@ -49,6 +45,10 @@
     background-color: #5a7a91;
     padding: 0.75rem 1rem;
     border-radius: 0.5rem;
+}
+
+.header-container{
+    margin-top: 0.5rem;
 }
 
 .footer-text {
@@ -119,31 +119,6 @@
     border-radius: 0.5rem;
 }
 
-
-/* 🎯 Estilos para el Carrusel Simulado del Tab 2 */
-
-/* Contenedor principal del Tab 2 */
-/*#tab2_component {
-    display: flex;
-    flex-direction: column; 
-    justify-content: space-between; 
-    height: 100%; 
-}*/
-
-/* Contenedor del contenido (la "página" actual del carrusel) */
-/*.contenido-carrusel {
-    flex-grow: 1; 
-    display: flex; 
-    justify-content: center;
-    align-items: center;
-}*/
-
-/* Contenedor de los botones de navegación */
-/*.contenedor-botones {
-    margin-top: 1rem;  
-    text-align: center;
-}*/
-
 /* Estilo para los botones */
 .btn-navegacion {
     background-color: #5a7a91;
@@ -166,13 +141,6 @@
 #tab2_component {
     margin-bottom: 0rem; /* o 0.2rem si quieres algo mínimo */
 }
-
-
-
-/*#tab2_component {
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);    
-    transition: box-shadow 0.3s ease;
-}*/
 
 #col-tab2 {
     box-shadow: 0 0 8px rgba(0, 0, 0, 0.2); 
